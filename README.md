@@ -1,2 +1,2 @@
-# Un-salu-mas-verde-
-Un proyecto para solucionar una problemática ambiental de nuestro pueblo 
+# Un-Salu-Más-Verde-
+Un proyecto para solucionar la problemática ambiental de nuestro pueblo.
